@@ -1,4 +1,4 @@
-# 歌声の比較(iOS アプリ)
+# Melone(iOS アプリ)
 
 - [サポート](https://pottodesu.github.io/soundanalyze-support/support.html)
 - [プライバシーポリシー](https://pottodesu.github.io/soundanalyze-support/privacy.html)
